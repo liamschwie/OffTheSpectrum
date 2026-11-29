@@ -1,0 +1,10 @@
+# Build products
+NetworkCompatibility.dylib
+dist/
+*.deb
+
+# macOS
+.DS_Store
+
+# Editors
+*.swp
