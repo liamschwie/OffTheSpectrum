@@ -1,6 +1,6 @@
 #!/bin/bash
 #
-# Packages NetworkCompatibility.dylib as jailbreak .debs (rootful + rootless).
+# Packages OffTheSpectrum.dylib as jailbreak .debs (rootful + rootless).
 # No Theos required: a deb is just an `ar` archive of debian-binary,
 # control.tar.gz and data.tar.gz. We build it manually so files are owned by
 # root:root (macOS dpkg-deb lacks --root-owner-field).
@@ -18,8 +18,8 @@ cd "$(dirname "$0")"
 VERSION="${SPEC_VERSION:-$(sed -n 's/^Version: //p' control)}"
 PKG_ID="$(sed -n 's/^Package: //p' control)"
 ARCHITECTURE="$(sed -n 's/^Architecture: //p' control)"
-DYLIB="NetworkCompatibility.dylib"
-PLIST="NetworkCompatibility.plist"
+DYLIB="OffTheSpectrum.dylib"
+PLIST="OffTheSpectrum.plist"
 DIST="dist"
 
 command -v bsdtar >/dev/null 2>&1 || { echo "bsdtar not found"; exit 1; }

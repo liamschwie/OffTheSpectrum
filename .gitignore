@@ -1,5 +1,5 @@
 # Build products
-NetworkCompatibility.dylib
+OffTheSpectrum.dylib
 dist/
 *.deb
 

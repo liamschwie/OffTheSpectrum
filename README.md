@@ -12,9 +12,9 @@ OffTheSpectrum was verified with Spectrum TV **9.78 (build 307725513)**. The dyl
 
 ## Installation
 
-### From a .deb
+### From a .deb (Releases)
 
-1. Choose the package in `dist/` for your jailbreak. Rootless packages end in `-rootless.deb`. Rootful packages end in `_iphoneos-arm64.deb`.
+1. Download the latest `.deb` from [Releases](https://github.com/liamschwie/OffTheSpectrum/releases). Rootless packages end in `-rootless.deb` (Dopamine, palera1n rootless). Rootful packages end in `_iphoneos-arm64.deb` (older jailbreaks).
 2. Transfer the package to your device and install it with Filza or your package manager.
 3. Fully close and reopen Spectrum TV.
 
@@ -27,7 +27,7 @@ Requires Xcode with the iPhoneOS SDK.
 ./package-deb.sh
 ```
 
-The build writes `NetworkCompatibility.dylib` beside the scripts. Packaging writes both the rootless and rootful `.deb` files to `dist/`.
+The build writes `OffTheSpectrum.dylib` beside the scripts. Packaging writes both the rootless and rootful `.deb` files to `dist/`.
 
 ## Technical Details
 
@@ -43,8 +43,8 @@ The build writes `NetworkCompatibility.dylib` beside the scripts. Packaging writ
 
 ## Troubleshooting
 
-Look for `[NetCompat]` in the device console when Spectrum TV launches. The startup log shows whether the dylib loaded and which checks it found. If the dylib loads with no matching checks after an app update, compare your version with the verified build above.
+Look for `[OffTheSpectrum]` in the device console when Spectrum TV launches. The startup log shows whether the dylib loaded and which checks it found. If the dylib loads with no matching checks after an app update, compare your version with the verified build above.
 
 ## License
 
-This project is available under the [MIT License](LICENSE). The vendored [fishhook](https://github.com/facebook/fishhook) source retains its BSD license notice.
+This project is made available under the [GNU GPLv3](LICENSE). The vendored [fishhook](https://github.com/facebook/fishhook) source retains its BSD license notice.

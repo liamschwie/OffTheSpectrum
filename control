@@ -1,9 +1,9 @@
-Package: com.spectrumcompat.networkcompatibility
+Package: com.liamschwie.offthespectrum
 Name: OffTheSpectrum
 Version: 1.0.0
 Architecture: iphoneos-arm64
 Description: Compatibility fixes for Spectrum TV on devices using a VPN, proxy, or jailbreak.
-Maintainer: SpectrumCompat <spectrumcompat@users.noreply.github.com>
-Author: SpectrumCompat
+Maintainer: Liam
+Author: Liam
 Section: Tweaks
 Depends: mobilesubstrate

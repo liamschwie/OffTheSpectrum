@@ -39,7 +39,7 @@
 #import "fishhook.h"
 #import "SpecNetworkCompat.h"
 
-#define SPEC_LOG(fmt, ...) NSLog(@"[NetCompat] " fmt, ##__VA_ARGS__)
+#define SPEC_LOG(fmt, ...) NSLog(@"[OffTheSpectrum] " fmt, ##__VA_ARGS__)
 
 // Declared manually to avoid header ambiguity.
 extern CFDictionaryRef CFNetworkCopySystemProxySettings(void);
