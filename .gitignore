@@ -1,10 +1,9 @@
-# Build products
-OffTheSpectrum.dylib
-dist/
-*.deb
+# Theos
+.theos/
+packages/
 
 # macOS
 .DS_Store
 
-# Editors
-*.swp
+# Project
+OffTheSpectrum.dylib

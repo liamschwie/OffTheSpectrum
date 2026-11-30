@@ -1,9 +1,11 @@
 Package: com.liamschwie.offthespectrum
 Name: OffTheSpectrum
-Version: 1.0.0
-Architecture: iphoneos-arm64
-Description: Compatibility fixes for Spectrum TV on devices using a VPN, proxy, or jailbreak.
-Maintainer: Liam
-Author: Liam
+Version: 1.0.1
+Architecture: iphoneos-arm
+Description: Lets Spectrum TV run on devices that use a VPN, proxy or jailbreak.
+Maintainer: liamschwie
+Author: liamschwie
 Section: Tweaks
-Depends: mobilesubstrate
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Icon: https://raw.githubusercontent.com/liamschwie/OffTheSpectrum/main/icon.png
+Homepage: https://github.com/liamschwie/OffTheSpectrum
